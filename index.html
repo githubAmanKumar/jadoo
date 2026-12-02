@@ -10,7 +10,7 @@
     <pre id="document">Loading...</pre>
 
     <script>
-      fetch("./src/index.txt")
+      fetch("https://github.com/githubAmanKumar/jadoo/blob/main/src/index.txt")
         .then((response) => {
           if (!response.ok) throw new Error("TXT file not found");
           return response.text();
