@@ -6,7 +6,7 @@ function DocumentViewer() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("/index.txt")
+    fetch("https://githubamankumar.github.io/jadoo/index.txt")
       .then((response) => {
         if (!response.ok) {
           throw new Error("File load nahi hui");
