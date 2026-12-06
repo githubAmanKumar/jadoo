@@ -547,7 +547,7 @@ function App() {
       />
 
       <div className="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(168,85,247,0.15),transparent_50%),radial-gradient(circle_at_70%_70%,rgba(34,211,238,0.15),transparent_50%)]" />
-      <div className="pointer-events-none fixed inset-0 z-40 opacity-[0.08] bg-[linear-gradient(transparent_50%,rgba(0,255,255,0.4)_50%)] bg-[length:100%_3px]" />
+      <div className="pointer-events-none fixed inset-0 z-40 opacity-[0.08] bg-[linear-gradient(transparent_50%,rgba(0,255,255,0.4)_50%)] bg-size-[100%_3px]" />
       <div className="pointer-events-none fixed inset-0 z-40 bg-[radial-gradient(circle_at_center,transparent_60%,rgba(0,0,0,0.9))]" />
 
       {/* CONTENT */}
@@ -678,7 +678,7 @@ function App() {
 
             <div className="h-1 w-full max-w-md overflow-hidden rounded-full bg-cyan-950/50">
               <div
-                className="h-full bg-gradient-to-r from-cyan-400 to-purple-400 shadow-[0_0_10px_rgba(34,211,238,0.8)] transition-all duration-200"
+                className="h-full bg-linear-to-r from-cyan-400 to-purple-400 shadow-[0_0_10px_rgba(34,211,238,0.8)] transition-all duration-200"
                 style={{ width: `${melodyProgress}%` }}
               />
             </div>
@@ -693,12 +693,12 @@ function App() {
                     onClick={() => handlePress(button)}
                     disabled={!booted}
                     className={`
-                      group relative flex aspect-square min-h-[60px] flex-col items-center justify-center
+                      group relative flex aspect-square min-h-15 flex-col items-center justify-center
                       rounded-xl border-2 text-base font-bold
                       transition-all duration-150 active:scale-90
                       ${
                         isActive
-                          ? "scale-95 border-purple-300 bg-gradient-to-br from-purple-500 to-cyan-500 text-black shadow-[0_0_35px_rgba(168,85,247,1)]"
+                          ? "scale-95 border-purple-300 bg-linear-to-br from-purple-500 to-cyan-500 text-black shadow-[0_0_35px_rgba(168,85,247,1)]"
                           : "border-cyan-700 bg-cyan-950/40 text-cyan-300 hover:border-cyan-400 hover:bg-cyan-900/50 hover:shadow-[0_0_20px_rgba(34,211,238,0.5)]"
                       }
                       disabled:opacity-30
@@ -719,12 +719,12 @@ function App() {
             <button
               onClick={playJadooMelody}
               disabled={isPlayingMelody || !booted}
-              className="group relative w-full max-w-md overflow-hidden rounded-lg border border-cyan-500 bg-gradient-to-r from-cyan-950/60 to-purple-950/60 px-4 py-3 text-[9px] font-bold tracking-[0.25em] text-cyan-200 transition-all hover:border-purple-400 hover:shadow-[0_0_30px_rgba(168,85,247,0.6)] disabled:cursor-not-allowed disabled:opacity-40 sm:text-[10px]"
+              className="group relative w-full max-w-md overflow-hidden rounded-lg border border-cyan-500 bg-linear-to-r from-cyan-950/60 to-purple-950/60 px-4 py-3 text-[9px] font-bold tracking-[0.25em] text-cyan-200 transition-all hover:border-purple-400 hover:shadow-[0_0_30px_rgba(168,85,247,0.6)] disabled:cursor-not-allowed disabled:opacity-40 sm:text-[10px]"
             >
               <span className="relative z-10">
                 {isPlayingMelody ? "◉ TRANSMITTING MELODY..." : "▶ PLAY JADOO MELODY"}
               </span>
-              <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-cyan-400/30 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+              <span className="absolute inset-0 -translate-x-full bg-linear-to-r from-transparent via-cyan-400/30 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
             </button>
 
             <div className="flex w-full max-w-md items-center gap-2">
